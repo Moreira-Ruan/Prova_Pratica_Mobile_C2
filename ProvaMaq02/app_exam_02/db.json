@@ -1,0 +1,32 @@
+{
+"menu": [
+  {
+    "codigo": "P001",
+    "nome": "Spaghetti Carbonara",
+    "descricao": "Massa italiana clássica com ovos, queijo Pecorino, pancetta e pimenta preta.",
+    "categoria": "Pratos Principais",
+    "preco": "R$ 55,00"
+  },
+  {
+    "codigo": "P002",
+    "nome": "Risoto de Cogumelos",
+    "descricao": "Arroz arbóreo cremoso com mix de cogumelos frescos e parmesão.",
+    "categoria": "Pratos Principais",
+    "preco": "R$ 62,00"
+  },
+  {
+    "codigo": "E001",
+    "nome": "Bruschetta de Tomate",
+    "descricao": "Pão italiano tostado com tomates frescos, manjericão, alho e azeite de oliva.",
+    "categoria": "Entradas",
+    "preco": "R$ 30,00"
+  },
+  {
+    "codigo": "S001",
+    "nome": "Tiramisu",
+    "descricao": "Sobremesa italiana com camadas de biscoito champagne, café e creme de mascarpone.",
+    "categoria": "Sobremesas",
+    "preco": "R$ 28,00"
+  }
+]
+}

@@ -1,0 +1,74 @@
+{
+"livros": [
+  {
+    "id": 1, 
+    "titulo": "Código Limpo: Habilidades Práticas do Agile Software",
+    "autor": "Robert C. Martin",
+    "categoria": "Engenharia de Software",
+    "preco": 129.90
+  },
+  {
+    "id": 2,
+    "titulo": "O Programador Pragmático: De Aprendiz a Mestre",
+    "autor": "Andrew Hunt, David Thomas",
+    "categoria": "Desenvolvimento de Software",
+    "preco": 115.50
+  },
+  {
+    "id": 3,
+    "titulo": "Padrões de Design: Soluções Reutilizáveis de Software Orientado a Objetos",
+    "autor": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides (Gang of Four)",
+    "categoria": "Arquitetura de Software",
+    "preco": 145.00
+  },
+  {
+    "id": 4,
+    "titulo": "Introdução aos Algoritmos",
+    "autor": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "categoria": "Algoritmos e Estrutura de Dados",
+    "preco": 350.75
+  },
+  {
+    "id": 5,
+    "titulo": "Arquitetura Limpa: O Guia do Artesão para Estrutura e Design de Software",
+    "autor": "Robert C. Martin",
+    "categoria": "Arquitetura de Software",
+    "preco": 99.80
+  },
+  {
+    "id": 6,
+    "titulo": "Refatoração: Aperfeiçoando o Design de Códigos Existentes",
+    "autor": "Martin Fowler",
+    "categoria": "Engenharia de Software",
+    "preco": 134.90
+  },
+  {
+    "id": 7,
+    "titulo": "O Mítico Homem-Mês: Ensaios sobre Engenharia de Software",
+    "autor": "Frederick P. Brooks Jr.",
+    "categoria": "Gerenciamento de Projetos",
+    "preco": 89.00
+  },
+  {
+    "id": 8,
+    "titulo": "Inteligência Artificial: Uma Abordagem Moderna",
+    "autor": "Stuart Russell, Peter Norvig",
+    "categoria": "Inteligência Artificial",
+    "preco": 420.00
+  },
+  {
+    "id": 9,
+    "titulo": "Sistemas Operacionais Modernos",
+    "autor": "Andrew S. Tanenbaum",
+    "categoria": "Sistemas Operacionais",
+    "preco": 280.40
+  },
+  {
+    "id": 10,
+    "titulo": "Redes de Computadores",
+    "autor": "Andrew S. Tanenbaum, David J. Wetherall",
+    "categoria": "Redes",
+    "preco": 265.00
+  }
+]
+}

@@ -1,0 +1,68 @@
+{
+  "universidade": "Universidade Evangélica de Goiás",
+  "campus": "Anápolis",
+  "cursos": [
+    {
+      "codigo": "CI001",
+      "nome": "Introdução à Ciência da Computação",
+      "descricao": "Um curso introdutório sobre os conceitos fundamentais da ciência da computação, incluindo algoritmos, estruturas de dados e programação.",
+      "creditos": 4,
+      "departamento": "Instituto de Informática",
+      "pre_requisitos": [],
+      "professores": [
+        {
+          "nome": "Dr. João da Silva",
+          "email": "joao.silva@ufg.br"
+        },
+        {
+          "nome": "Dra. Maria Oliveira",
+          "email": "maria.oliveira@ufg.br"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT001",
+      "nome": "Cálculo I",
+      "descricao": "Um curso fundamental em cálculo diferencial e integral de uma variável.",
+      "creditos": 6,
+      "departamento": "Instituto de Matemática e Estatística",
+      "pre_requisitos": [],
+      "professores": [
+        {
+          "nome": "Dr. Carlos Pereira",
+          "email": "carlos.pereira@ufg.br"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS001",
+      "nome": "Física I",
+      "descricao": "Um curso introdutório de mecânica clássica.",
+      "creditos": 4,
+      "departamento": "Instituto de Física",
+      "pre_requisitos": [
+        "MAT001"
+      ],
+      "professores": [
+        {
+          "nome": "Dra. Ana Costa",
+          "email": "ana.costa@ufg.br"
+        }
+      ]
+    },
+    {
+      "codigo": "ADM001",
+      "nome": "Introdução à Administração",
+      "descricao": "Visão geral das principais áreas da administração de empresas.",
+      "creditos": 4,
+      "departamento": "Faculdade de Administração, Ciências Contábeis e Ciências Econômicas",
+      "pre_requisitos": [],
+      "professores": [
+        {
+          "nome": "Dr. Roberto Souza",
+          "email": "roberto.souza@ufg.br"
+        }
+      ]
+    }
+  ]
+}
